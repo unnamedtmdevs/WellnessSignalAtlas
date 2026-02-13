@@ -9,16 +9,18 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+        MainTabView()
     }
 }
 
-#Preview {
+#Preview("iPhone SE") {
+    ContentView()
+}
+
+#Preview("iPhone 15 Pro Max") {
+    ContentView()
+}
+
+#Preview("iPad Air 11-inch") {
     ContentView()
 }
